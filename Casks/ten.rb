@@ -1,6 +1,6 @@
 cask "ten" do
   version "1.0"
-  sha256 "44d473394bca0d69ebbe9bed473ed40d239a15ee37a07a09a707135364b1e4e8"
+  sha256 "1bb733087582f4636f12a6258667acbc46ae74d47d413668a0c3113101d8f47b"
 
   url "https://tenclipboard.app/download/Ten-#{version}.dmg"
   name "Ten"
